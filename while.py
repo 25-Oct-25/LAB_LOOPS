@@ -9,15 +9,16 @@ for num in range (45, 211):
 
 
 
-while True :
-   answer = input("what is the product of 7 * 24 ?") 
-    
-   if answer == 168:
-      print("You answered this question correctly")
 
-      break
-   else :
-      print("Your answer is wrong, try again ..")
+while True:
+    
+        answer = int(input("What is the product of 7 * 24? "))
+        if answer == 168:  
+            print("You answered this Question correctly")
+            break
+        else:
+            print("Your Answer is wrong, try again..")
+   
 
 
 
